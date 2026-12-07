@@ -5,6 +5,15 @@ title: Photos
 
 <div id="contents">
 			<table class="each">
+				<caption><b>LH 국토기술대전 시상식 2026</b>: 킨텍스, 고양 (2026.11.27)</caption>
+				<tbody><tr>
+					<td class="three"><a href="/photos/pictures/2026-LH/1.jpg"><img class="photo" src="/photos/thumbnails/2026-LH/1_sum.png" alt="2026-LH"></a></td>
+					<td class="three"><a href="/photos/pictures/2026-LH/2.jpg"><img class="photo" src="/photos/thumbnails/2026-LH/2_sum.png" alt="2026-LH"></a></td>
+					<td class="three"><a href="/photos/pictures/2026-LH/3.jpg"><img class="photo" src="/photos/thumbnails/2026-LH/3_sum.png" alt="2026-LH"></a></td>
+				</tr>
+			</tbody></table>
+	
+			<table class="each">
 				<caption><b>KCGS 2026</b>: 디오션 리조트, 여수 (2026.06.30 ~ 2026.07.03)</caption>
 				<tbody><tr>
 					<td class="three"><a href="/photos/pictures/2026-KCGS/1.jpg"><img class="photo" src="/photos/thumbnails/2026-KCGS/1_sum.png" alt="2026-KCGS"></a></td>
