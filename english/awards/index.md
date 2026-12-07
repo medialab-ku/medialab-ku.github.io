@@ -3,6 +3,16 @@ layout: post
 title: Awards
 ---
 
+### The 17th LH Land Technology Expo Award Ceremony (2026.11.27)
+<br>
+
+<img src="/awards/20261127.jpg" width="320">
+* Dongmin Kim, Seungmok Lyoo
+  * Encouragement Award
+
+<br>
+
+
 ### Seoul Future Talent Foundation AI Seoul Tech Research Support Program Scholarship Award Ceremony (2026.06.19)
 <br>
 
